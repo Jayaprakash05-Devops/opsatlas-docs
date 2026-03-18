@@ -1,0 +1,179 @@
+.opsatlas-page-toc {
+  display: none;
+}
+
+.opsatlas-repo-link {
+  display: none;
+}
+
+.opsatlas-clock {
+  display: none;
+}
+
+@media (min-width: 1400px) {
+  .wy-nav-content {
+    max-width: 1180px;
+    position: relative;
+  }
+
+  .opsatlas-page-toc {
+    display: block;
+    position: fixed;
+    top: 88px;
+    right: 28px;
+    width: 260px;
+    max-height: calc(100vh - 120px);
+    overflow: auto;
+    padding: 1rem;
+    border: 1px solid #d8dee4;
+    border-radius: 6px;
+    background: #fcfcfc;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    z-index: 10;
+  }
+
+  .opsatlas-repo-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    position: fixed;
+    top: 24px;
+    right: 28px;
+    width: 260px;
+    padding: 0.7rem 1rem;
+    border: 1px solid #d8dee4;
+    border-radius: 6px;
+    background: #fcfcfc;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    color: #202020;
+    text-decoration: none;
+    z-index: 10;
+  }
+
+  .opsatlas-repo-link:hover,
+  .opsatlas-repo-link:focus-visible {
+    text-decoration: none;
+    border-color: #2980b9;
+  }
+
+  .wy-nav-content-wrap {
+    margin-right: 280px;
+  }
+
+  .opsatlas-clock {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    position: fixed;
+    right: 28px;
+    bottom: 24px;
+    width: 260px;
+    padding: 0.9rem 1rem;
+    border: 1px solid #d8dee4;
+    border-radius: 6px;
+    background: #fcfcfc;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    z-index: 10;
+  }
+}
+
+.opsatlas-page-toc__title {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #404040;
+}
+
+.opsatlas-repo-link__label,
+.opsatlas-repo-link__value {
+  margin: 0;
+}
+
+.opsatlas-repo-link__identity {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.opsatlas-repo-link__icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  color: #202020;
+}
+
+.opsatlas-repo-link__label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+}
+
+.opsatlas-repo-link__value {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #2980b9;
+}
+
+.opsatlas-page-toc__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.opsatlas-page-toc__item {
+  margin: 0;
+  padding: 0;
+}
+
+.opsatlas-page-toc__item + .opsatlas-page-toc__item {
+  margin-top: 0.4rem;
+}
+
+.opsatlas-page-toc__item--depth-3 {
+  padding-left: 0.9rem;
+}
+
+.opsatlas-page-toc__link {
+  display: block;
+  color: #2980b9;
+  text-decoration: none;
+  line-height: 1.35;
+  font-size: 0.92rem;
+}
+
+.opsatlas-page-toc__link:hover,
+.opsatlas-page-toc__link:focus-visible {
+  text-decoration: underline;
+}
+
+.opsatlas-clock__label {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+}
+
+.opsatlas-clock__date,
+.opsatlas-clock__time {
+  margin: 0;
+  color: #202020;
+}
+
+.opsatlas-clock__date {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.opsatlas-clock__time {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #2980b9;
+}

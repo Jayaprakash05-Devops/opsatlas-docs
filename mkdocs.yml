@@ -1,0 +1,25 @@
+site_name: OpsAtlas Public Documentation
+site_description: Product-facing documentation for OpsAtlas.
+site_url: https://jayaprakash05-devops.github.io/opsatlas-docs/
+repo_name: opsatlas-docs
+repo_url: https://github.com/Jayaprakash05-Devops/opsatlas-docs
+theme:
+  name: readthedocs
+extra_css:
+  - assets/stylesheets/docs-extra.css
+extra_javascript:
+  - assets/javascripts/page-toc.js
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Overview:
+    - Introduction: index.md
+    - Getting Started: getting-started.md
+  - User Guide:
+    - Product Features: PRODUCT_FEATURES.md
+    - User Flows: USER_FLOWS.md
+    - Feature Map: FEATURE_MAP.md
+    - Commercial And Enterprise Guide: COMMERCIAL_AND_ENTERPRISE.md
