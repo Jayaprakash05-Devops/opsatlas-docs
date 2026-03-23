@@ -35,6 +35,10 @@ Use this template when:
 6. In GitHub, enable Pages with `GitHub Actions` as the source.
 7. Let the `Deploy Docs` workflow publish the site.
 
+If the deploy job fails with `HttpError: Not Found` in `actions/deploy-pages@v4`, GitHub Pages is not enabled for that repository yet. Save the Pages source setting first, then rerun the workflow.
+
+This repository can also be updated automatically from the private `opsatlas` repository if that repo runs the `Sync Public Docs Repo` workflow with a token that can push here.
+
 ## Preconfigured Values
 
 This template is already configured for:

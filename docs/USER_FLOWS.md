@@ -196,6 +196,45 @@ Why this helps:
 - Complex ideas become easier to explain when users can draw them instead of describing everything in text.
 - Visual work stays connected to the rest of the workspace through reuse and search.
 
+## Create a Carbon Code Snapshot
+
+Use this when a code block, shell command, or config example needs to be shared as a polished image.
+
+1. Open the Carbon page.
+2. Paste the code, command, or configuration snippet.
+3. Choose the language, theme, background, font, and display settings.
+4. Review the in-app preview.
+5. Open the prepared link in Carbon.
+6. Export the final image from Carbon for use in a publication, note, or external share.
+
+Expected result:
+- Carbon opens with your snippet and styling preferences already filled in.
+- Recent Carbon launches remain available in OpsAtlas for quick reuse.
+
+Why this helps:
+- Users can move from raw code to a polished visual faster.
+- Repeated code-sharing workflows become more consistent across the workspace.
+
+## Practice In The Learning Terminal
+
+Use this when you want to run Linux or DevOps commands as part of learning.
+
+1. Open the Terminal page.
+2. Choose a lesson workspace if you want a focused starter scenario.
+3. Start with a quick practice command or type your own command.
+4. Save useful commands as snippets if you want to reuse them later.
+5. Review the output and the current working directory.
+6. Reset the sandbox when you want to start again from a clean workspace.
+
+Expected result:
+- Commands run inside an isolated Linux-based learning environment.
+- The working directory persists across commands until the sandbox is reset.
+- Lesson workspaces give the user ready-made files for shell practice, config inspection, incident review, or K8sQuest-style manifest debugging around Services, readiness probes, and RBAC.
+
+Why this helps:
+- Learning becomes hands-on instead of only theoretical.
+- Users can practice command-line workflows without affecting the main application repository.
+
 ## Use the Workspace Assistant
 
 Use this when you want help grounded in your own workspace content.

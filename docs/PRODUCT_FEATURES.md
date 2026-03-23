@@ -34,6 +34,8 @@ The product is designed around a practical engineering workflow:
 | Saved collections | No | Yes | Yes |
 | Publications and publishing | No | Yes | Yes |
 | Whiteboards | No | Yes | Yes |
+| Carbon code snapshots | No | Yes | Yes |
+| Learning terminal | No | Yes | Yes |
 | Certifications workspace | No | Yes | Yes |
 | In-app AI assistant | No | Yes | Yes |
 | User and tier administration | No | No | Yes |
@@ -278,6 +280,42 @@ Typical user scenarios:
 - Sketch a system architecture before implementation.
 - Map an incident flow or troubleshooting process.
 - Create a diagram that will later be reused in a publication.
+
+### Carbon Code Snapshots
+
+Function:
+- Lets users prepare a code, shell, or configuration snippet inside OpsAtlas and open it directly in carbon.now.sh.
+- Preserves presentation settings such as theme, background, font, line numbers, and padding.
+- Keeps recent Carbon launches locally so users can reopen or reload previous snippet setups quickly.
+
+What the user gets:
+- A faster way to turn useful snippets into polished visuals for sharing.
+- Less manual re-entry when moving from workspace content into Carbon.
+- A repeatable way to create code snapshots for publications, notes, demos, or social sharing.
+
+Typical user scenarios:
+- Turn a shell command sequence into an onboarding image.
+- Generate a styled code snapshot for a blog or internal document.
+- Reuse a saved Carbon preset for recurring architecture or automation examples.
+
+### Learning Terminal
+
+Function:
+- Provides a Linux learning terminal inside OpsAtlas for practicing shell and DevOps commands.
+- Runs commands in an isolated sandbox instead of the main application repository environment.
+- Keeps the current working directory for the session and includes lesson-specific starter workspaces for learning.
+- Supports saved command snippets so users can keep reusable commands close to the terminal.
+
+What the user gets:
+- A real command-line space for hands-on learning.
+- A safer place to practice shell navigation, inspection, and tooling commands.
+- A terminal workflow that fits naturally alongside notes, resources, Carbon snapshots, and publications.
+
+Typical user scenarios:
+- Practice `ls`, `pwd`, `cat`, `find`, and shell navigation.
+- Switch between shell, config-inspection, incident-drill, and K8sQuest-style debugging lesson workspaces for services, readiness probes, and RBAC fixes.
+- Save useful commands as snippets and reload them later without retyping.
+- Capture useful terminal output in notes or convert commands into shareable Carbon images.
 
 ### Video Spotlight
 
