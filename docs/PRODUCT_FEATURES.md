@@ -17,12 +17,14 @@ The product is designed around a practical engineering workflow:
 
 ## Plan Comparison
 
-| Capability | Commercial | Enterprise | Admin |
+| Capability | Community | Enterprise | Admin |
 | --- | --- | --- | --- |
 | Sign in and manage account | Yes | Yes | Yes |
+| Plan picker after registration | Yes | Yes | Yes |
 | Minimal profile editing | Yes | Yes | Yes |
 | Public profile sharing | Limited | Yes | Yes |
 | Shared video spotlight | Yes | Yes | Yes |
+| Upgrade page and plan comparison | Yes | Yes | Yes |
 | Full dashboard | No | Yes | Yes |
 | Workspace search | No | Yes | Yes |
 | Learning paths | No | Yes | Yes |
@@ -49,10 +51,40 @@ Function:
 - Lets users create accounts and access the workspace securely.
 - Issues JWT-backed sessions through the gateway.
 - Applies backend-enforced password rules during registration.
+- Presents a centered glass-card sign-in page with tab-based switching between Sign in and Create account.
+- Starts new accounts with the Community plan and forwards them to the plan picker immediately after registration.
 
 What the user gets:
 - A personal account with consistent access across all protected features.
 - Secure sign-in behavior with plan-aware access control.
+- A clear starting point that does not require navigating settings to understand plan capabilities.
+
+### Plan Picker After Registration
+
+Function:
+- Appears immediately after a new account is created.
+- Asks the user to confirm either Community or Enterprise before entering the dashboard.
+- Sets the right expectations about which workspace capabilities are available from the first session.
+
+What the user gets:
+- An explicit plan confirmation step rather than discovering limits later.
+- A clean starting context for first-time workspace use.
+
+### Upgrade Page
+
+Function:
+- Available at `/upgrade` from the sidebar "Plans & features" link visible to Community users, and from the dashboard upgrade banner.
+- Shows a 16-row side-by-side comparison of Community and Enterprise capabilities.
+- Explains the 3-step process for requesting an Enterprise upgrade.
+
+What the user gets:
+- A clear picture of everything that becomes available on Enterprise without contacting support.
+- A low-friction entry point to starting an upgrade request when the user is ready.
+
+Typical user scenarios:
+- A Community user reaches the dashboard and wants to know what the Enterprise plan includes before upgrading.
+- A user clicks the amber banner on the Community dashboard to see the full feature list.
+- A team member wants to understand the upgrade request process before raising it with their organisation.
 
 ### Dashboard
 
